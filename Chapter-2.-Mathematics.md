@@ -1,3 +1,8 @@
-* [[General Problem Solving Techniques]]
-* [[Designing Efficient Algorithms]]
-* [[Dynamic Programming]]
+Basic Problems
+Counting
+Number Theory
+Game Theory
+Probability
+Permutation
+Matrix & System of Linear Equations
+Numerical Methods
