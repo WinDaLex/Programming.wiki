@@ -3,5 +3,5 @@
 * [Chapter 3. Data Structures][Chapter 3. Data Structures]
 * [Chapter 4. Geometry][Chapter 4. Geometry]
 * [Chapter 5. Graph Theory][Chapter 5. Graph Theory]
-* [Chapter 6. Selected Topics][Chapter 6. Selected Topics]
+* [Chapter 6. Selected Topics][Selected Topics]
  [GitHub](http://github.com/)
