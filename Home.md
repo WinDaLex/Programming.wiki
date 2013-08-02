@@ -7,7 +7,6 @@
 * Volume 5. Dynamic Programming
 * Volume 6. Mathematical Concepts and Methods
 * Volume 7. Graph Algorithms and Implementation Techniques
-
 ### AOAPC I: Beginning Algorithm Contests -- Training Guide (Rujia Liu)
 * [[Chapter 1. Algorithm Design]]
 * [[Chapter 2. Mathematics]]
