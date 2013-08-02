@@ -1,6 +1,0 @@
-* [[Chapter 1. Algorithm Design]]
-* [[Chapter 2. Mathematics]]
-* [[Chapter 3. Data Structures]]
-* [[Chapter 4. Geometry]]
-* [[Chapter 5. Graph Theory]]
-* [[Chapter 6. Selected Topics]]
