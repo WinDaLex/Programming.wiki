@@ -14,5 +14,4 @@
     * [[Chapter 4. Geometry]]
     * [[Chapter 5. Graph Theory]]
     * [[Chapter 6. Selected Topics]]
-
 * 2013 Multi-University Training Contest
