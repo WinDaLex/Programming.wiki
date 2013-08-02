@@ -5,3 +5,5 @@
 * [Chapter 5. Graph Theory][Chapter 5. Graph Theory]
 * [Chapter 6. Selected Topics][Selected Topics]
  [GitHub](http://github.com/)
+
+[my internal link][Home]
