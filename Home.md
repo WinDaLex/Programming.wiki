@@ -1,4 +1,4 @@
-* AOAPC I: Beginning Algorithm Contests (Rujia Liu)
+# AOAPC I: Beginning Algorithm Contests (Rujia Liu)
     * Volume 0. Getting Started
     * Volume 1. Elementary Problem Solving
     * Volume 2. Data Structures
