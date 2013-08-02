@@ -6,4 +6,4 @@
 * [Chapter 6. Selected Topics][Selected Topics]
  [GitHub](http://github.com/)
 
-[Home][Home]
+[[Home|Home]]
