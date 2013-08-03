@@ -1,0 +1,5 @@
+* **Fundamental Data Structures**
+    * Examples
+        * [[UVa 11995 - I Can Guess the Data Structure! | UVa 11995]]
+        * [[UVa 11991 - Easy Problem from Rujia Liu? | UVa 11991]]
+        * [[UVa 1203 - Argus | UVa 1203]]
