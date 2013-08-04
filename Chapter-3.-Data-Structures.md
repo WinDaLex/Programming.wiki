@@ -5,3 +5,4 @@
         * [[UVa 1203 - Argus | UVa 1203]]
         * [[UVa 11997 - K Smallest Sums | UVa 11997]]
         * [[UVa 1160 - X-Plosives | UVa 1160]]
+        * [[UVa 1329 - Corporative Network | UVa 1329]]
