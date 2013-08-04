@@ -4,3 +4,4 @@
         * [[UVa 11991 - Easy Problem from Rujia Liu? | UVa 11991]]
         * [[UVa 1203 - Argus | UVa 1203]]
         * [[UVa 11997 - K Smallest Sums | UVa 11997]]
+        * [[UVa 1160 - X-Plosives | UVa 1160]]
