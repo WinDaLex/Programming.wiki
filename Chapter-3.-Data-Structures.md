@@ -6,3 +6,5 @@
         * [[UVa 11997 - K Smallest Sums | UVa 11997]]
         * [[UVa 1160 - X-Plosives | UVa 1160]]
         * [[UVa 1329 - Corporative Network | UVa 1329]]
+    * Exercises: Beginner
+        * [[UVa 11988 - Broken Keyboard (a.k.a. Beiju Text) | UVa 11988]]
