@@ -8,3 +8,4 @@
         * [[UVa 1329 - Corporative Network | UVa 1329]]
     * Exercises: Beginner
         * [[UVa 11988 - Broken Keyboard (a.k.a. Beiju Text) | UVa 11988]]
+        * [[UVa 11136 - Hoax or what | UVa 11136]]
