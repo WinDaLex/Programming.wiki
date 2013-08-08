@@ -1,12 +1,12 @@
 * **Fundamental Data Structures**
     * Examples
-        * [[UVa 11995 - I Can Guess the Data Structure! | UVa 11995]]
-        * [[UVa 11991 - Easy Problem from Rujia Liu? | UVa 11991]]
-        * [[UVa 1203 - Argus | UVa 1203]]
-        * [[UVa 11997 - K Smallest Sums | UVa 11997]]
-        * [[UVa 1160 - X-Plosives | UVa 1160]]
-        * [[UVa 1329 - Corporative Network | UVa 1329]]
+        * [[ UVa 11995 - I Can Guess the Data Structure! | UVa 11995 ]]
+        * [[ UVa 11991 - Easy Problem from Rujia Liu? | UVa 11991 ]]
+        * [[ UVa 1203 - Argus | UVa 1203]]
+        * [[ UVa 11997 - K Smallest Sums | UVa 11997 ]]
+        * [[ UVa 1160 - X-Plosives | UVa 1160 ]]
+        * [[ UVa 1329 - Corporative Network | UVa 1329 ]]
     * Exercises: Beginner
-        * [[UVa 11988 - Broken Keyboard (a.k.a. Beiju Text) | UVa 11988]]
-        * [[UVa 11136 - Hoax or what | UVa 11136]]
-        * [[UVa 10588 - Queuing at the doctors | UVa 10588 ]]
+        * [[ UVa 11988 - Broken Keyboard (a.k.a. Beiju Text) | UVa 11988 ]]
+        * [[ UVa 11136 - Hoax or what | UVa 11136]]
+        * [[ UVa 10588 - Queuing at the doctors | UVa 10588 ]]
