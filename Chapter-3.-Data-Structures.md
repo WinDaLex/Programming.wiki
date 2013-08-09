@@ -10,3 +10,4 @@
         * [[ UVa 11988 - Broken Keyboard (a.k.a. Beiju Text) | UVa 11988 ]]
         * [[ UVa 11136 - Hoax or what | UVa 11136]]
         * [[ UVa 10588 - Queuing at the doctors | UVa 10588 ]]
+        * [[ UVa 10410 - Tree Reconstruction | UVa 10410 ]]
