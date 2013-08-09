@@ -11,3 +11,4 @@
         * [[ UVa 11136 - Hoax or what | UVa 11136]]
         * [[ UVa 10588 - Queuing at the doctors | UVa 10588 ]]
         * [[ UVa 10410 - Tree Reconstruction | UVa 10410 ]]
+        * [[ UVa 10895 - Matrix Transpose | UVa 10895 ]]
