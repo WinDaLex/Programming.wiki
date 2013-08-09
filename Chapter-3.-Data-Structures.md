@@ -12,3 +12,7 @@
         * [[ UVa 10588 - Queuing at the doctors | UVa 10588 ]]
         * [[ UVa 10410 - Tree Reconstruction | UVa 10410 ]]
         * [[ UVa 10895 - Matrix Transpose | UVa 10895 ]]
+        * [[ UVa 246 - 10-20-30 | UVa 246 ]]
+        * [[ UVa 514 - Rails | UVa 514 ]]
+        * [[ UVa 536 - Tree Recovery | UVa 536 ]]
+        * [[ UVa 548 - Tree | UVa 548 ]]
