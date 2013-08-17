@@ -16,3 +16,5 @@
         * [[ UVa 514 - Rails | UVa 514 ]]
         * [[ UVa 536 - Tree Recovery | UVa 536 ]]
         * [[ UVa 548 - Tree | UVa 548 ]]
+    * Exercises: Intermediate
+        * [[ UVa 11987 - Almost Union-Find | UVa 11987 ]]
