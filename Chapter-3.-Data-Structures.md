@@ -18,3 +18,16 @@
         * [[ UVa 548 - Tree | UVa 548 ]]
     * Exercises: Intermediate
         * [[ UVa 11987 - Almost Union-Find | UVa 11987 ]]
+
+* **Maintaining Interval Data**
+    * Examples
+        * [[ UVa 1428 - Ping pong | UVa 1428 ]]
+        * [[ UVa 11235 - Frequent values | UVa 11235 ]]
+        * [[ UVa 1400 - "Ray, Pass me the dishes!" | UVa 1400 ]]
+        * [[ UVa 11992 - Fast Matrix Operations | UVa 11992 ]]
+    * Exercises: Beginner
+        * [[ UVa 12086 - Potentiometers | UVa 12086 ]]
+        * [[ UVa 1513 - Movie collection | UVa 1513 ]]
+        * [[ UVa 12299 - RMQ with Shifts | UVa 12299 ]]
+        * [[ UVa 1232 - SKYLINE | UVa 1232 ]]
+        * [[ UVa 11525 - Permutation | UVa 11525 ]]
