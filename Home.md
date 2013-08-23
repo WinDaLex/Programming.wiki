@@ -15,15 +15,3 @@
 * [[Chapter 4. Geometry]]
 * [[Chapter 5. Graph Theory]]
 * [[Chapter 6. Selected Topics]]
-
-### 2013 Multi-University Training Contest
-* [[2013 Multi-University Training Contest 1]]
-* [[2013 Multi-University Training Contest 2]]
-* [[2013 Multi-University Training Contest 3]]
-* [[2013 Multi-University Training Contest 4]]
-* [[2013 Multi-University Training Contest 5]]
-* [[2013 Multi-University Training Contest 6]]
-* [[2013 Multi-University Training Contest 7]]
-* [[2013 Multi-University Training Contest 8]]
-* [[2013 Multi-University Training Contest 9]]
-* [[2013 Multi-University Training Contest 10]]
