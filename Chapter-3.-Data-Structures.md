@@ -31,3 +31,8 @@
         * [[ UVa 12299 - RMQ with Shifts | UVa 12299 ]]
         * [[ UVa 1232 - SKYLINE | UVa 1232 ]]
         * [[ UVa 11525 - Permutation | UVa 11525 ]]
+
+* **String Algorithms**
+    * Examples
+        * [[ UVa 1401 - Remember the Word | UVa 1401 ]]
+        * [[ UVa 11732 - strcmp() Anyone? | UVa 11732 ]]
