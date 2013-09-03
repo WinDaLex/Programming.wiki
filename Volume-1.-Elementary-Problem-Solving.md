@@ -1,4 +1,4 @@
-* String
+* **String**
     * [[ UVa 401 - Palindromes | UVa 401 ]]
     * [[ UVa 10010 - Where's Waldorf? | UVa 10010 ]]
     * [[ UVa 10361 - Automatic Poetry | UVa 10361 ]]
@@ -8,13 +8,13 @@
     * [[ UVa 10815 - Andy's First Dictionary | UVa 10815 ]]
     * [[ UVa 644 - Immediate Decodability | UVa 644 ]]
     * [[ UVa 10115 - Automatic Editing | UVa 10115 ]]
-* Big Number
+* **Big Number**
     * [[ UVa 424 - Integer Inquiry | UVa 424 ]]
     * [[ UVa 10106 - Product |  UVa 10106 ]]
     * [[ UVa 465 - Overflow |  UVa 465 ]]
     * [[ UVa 748 - Exponentiation |  UVa 748 ]]
     * [[ UVa 10494 - If We Were a Child Again |  UVa 10494 ]]
-* Sorting/Searching
+* **Sorting/Searching**
     * [[ UVa 340 - Master-Mind Hints |  UVa 340 ]]
     * [[ UVa 10420 - List of Conquests |  UVa 10420 ]]
     * [[ UVa 10474 - Where is the Marble? |  UVa 10474 ]]
@@ -27,8 +27,8 @@
     * [[ UVa 10194 - Football (aka Soccer) |  UVa 10194 ]]
     * [[ UVa 755 - 487--3279 |  UVa 755 ]]
     * [[ UVa 10785 - The Mad Numerologist |  UVa 10785 ]]
-* Maths - Misc
+* **Maths - Misc**
     * [[ UVa 113 - Power of Cryptography |  UVa 113 ]]
     * ...
-* Maths - Number Theory
-* Maths - Simple Geometry
+* **Maths - Number Theory**
+* **Maths - Simple Geometry**
