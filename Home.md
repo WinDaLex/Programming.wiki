@@ -17,4 +17,4 @@
 * [[ Chapter 6. Selected Topics ]]
 
 ### Codeforces
-* [[ Round #1-10 ]]
+* [[ Round #1~10 ]]
