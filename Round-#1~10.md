@@ -10,6 +10,7 @@
     * [[ A | CF 3A ]]
     * [[ B | CF 3B ]]
     * [[ C | CF 3C ]]
+    * [[ D | CF 3D ]]
 * **Round #4**
 * **Round #5**
 * **Round #6**
