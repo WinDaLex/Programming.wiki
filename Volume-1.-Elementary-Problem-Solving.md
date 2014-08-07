@@ -29,6 +29,21 @@
     * [[ UVa 10785 - The Mad Numerologist |  UVa 10785 ]]
 * **Maths - Misc**
     * [[ UVa 113 - Power of Cryptography |  UVa 113 ]]
-    * ...
+    * [[ UVa 10161 - Ant on a Chessboard | UVa 10161 ]]
+    * [[ UVa 253 - Cube painting | UVa 253 ]]
+    * [[ UVa 621 - Secret Research | UVa 621 ]]
+    * [[ UVa 10025 - The ? 1 ? 2 ? ... ? n = k problem | UVa 10025 ]]
+    * [[ UVa 591 - Box of Bricks | UVa 591 ]]
+    * [[ UVa 107 - The Cat in the Hat | UVa 107 ]]
+    * [[ UVa 573 - The Snail | UVa 573 ]]
+    * [[ UVa 846 - Steps | UVa 846 ]]
+    * [[ UVa 10499 - The Land of Justice | UVa 10499 ]]
+    * [[ UVa 10790 - How Many Points of Intersection? | UVa 10790 ]]
+    * [[ UVa 11044 - Searching for Nessy | UVa 11044 ]]
+    * [[ UVa 10719 - Quotient Polynomial | UVa 10719 ]]
+    * [[ UVa 10177 - (2/3/4)-D Sqr/Rects/Cubes/Boxes? | UVa 10177 ]]
+    * [[ UVa 10916 - Factstone Benchmark | UVa 10916 ]]
+    * [[ UVa 10970 - Big Chocolate | UVa 10970 ]]
+    * [[ UVa 10014 - Simple calculations | UVa 10014 ]]
 * **Maths - Number Theory**
 * **Maths - Simple Geometry**
