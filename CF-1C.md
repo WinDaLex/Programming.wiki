@@ -1,4 +1,4 @@
-## Ancient Berland Circus (undone)
+## Ancient Berland Circus
 
 ### Description
 
@@ -34,7 +34,7 @@
 
 然后，我们可以用 atan2 函数，来求出从中心点到顶点的直线，进而求出每个角的大小。
 
-最后，假设所求多边形的边数为 n，求出的中心点为(x<sub>0</sub>, y<sub>0</sub>)因为每个角的度数为 2π / n，所以任意角度相减也是 2π / n 的倍数。由于 N 的取值范围不大，并且所求的是最小面积，我们便可以从小到大枚举 n 的值来找到符合条件的 n。代码如下：
+假设所求多边形的边数为 n，求出的中心点为(x<sub>0</sub>, y<sub>0</sub>)因为每个角的度数为 2π / n，所以任意角度相减也是 2π / n 的倍数。由于 N 的取值范围不大，并且所求的是最小面积，我们便可以从小到大枚举 n 的值来找到符合条件的 n。代码如下：
 * a<sub>i</sub> = atan2(y<sub>i</sub> - y<sub>0</sub>, x<sub>i</sub> - x<sub>0</sub>)
 * ΣΣ fabs(sin(n · (a<sub>i</sub> - a<sub>j</sub>) / 2)) == 0
 
