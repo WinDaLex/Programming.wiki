@@ -6,7 +6,7 @@ The following is some tools you will need and the knowledge you should acquire i
 
 ## Tools
 
-To become a programmer, the first and also most important step is to choose your work environment. I recommend you extremely to use some operating systems which are based on Unix or Linux like [Ubuntu](www.ubuntu.com/) and Mac OS X. It is very necessary from you to stop using Windows operating systems which most people use as I know. Please remember, Windows will stop a programmer to think undoubtedly. That's also a common way to kill a excellent programmer, and cultivate a terrible programmer.
+To become a programmer, the first and also most important step is to choose your work environment. I recommend you extremely to use some operating systems which are based on Unix or Linux like [Ubuntu](http://www.ubuntu.com/) and Mac OS X. It is very necessary from you to stop using Windows operating systems which most people use as I know. Please remember, Windows will stop a programmer to think undoubtedly. That's also a common way to kill a excellent programmer, and cultivate a terrible programmer.
 
 * [[Online Judge]]
 * [[Linux]]
