@@ -12,7 +12,7 @@ And then, [[Here|Build Your Programming Environment]] are some tutors that can t
 
 ## Knowledge
 
-The following knowledge is what you need to acquire in programming. Some people will think it is too relative to algorithms or data structures. However, as I see, it is exactly basic knowledge in programming. Although maybe you just want to become a software engineer, it will be beneficial for you. Cause maybe you will not use these knowledge in your ordinary programming career, it will still improve your programming skill indeed.
+The following knowledge is what you should acquire in programming. Some people will think it is too relative to algorithms or data structures. However, as I see, it is exactly basic knowledge in programming. Although maybe you just want to become a software engineer, it will be beneficial for you. Cause maybe you will not use these knowledge in your ordinary programming career, it will still improve your programming skill indeed.
  
 * [[Sorting Algorithm]]
 * [[List]]
