@@ -11,3 +11,11 @@ Besides, the nodes which don't have any children can be called leaves.
 Binary tree, whose nodes have two children as most, is the most common category in trees.
 
 Trees subject to some characters can be call full binary trees, perfect binary trees or complete binary trees: Nodes in full binary trees always have two children; perfect binary trees is a kind of full binary tree and their leaves have the same level; There are always full nodes in each level of complete trees.
+
+## Computation of nodes
+
+## Recursion
+
+* the height of a tree
+
+## The Way of Traverse
