@@ -16,6 +16,8 @@ Trees subject to some characters can be call full binary trees, perfect binary t
 
 ## Computation of nodes
 
+Eular
+
 ## Recursion
 
 * the height of a tree
