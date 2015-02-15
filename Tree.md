@@ -28,3 +28,6 @@ Eular
 * in-order walk
 * post-order walk
 * level-order walk
+
+## Storage method
+
