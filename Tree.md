@@ -21,3 +21,8 @@ Trees subject to some characters can be call full binary trees, perfect binary t
 * the height of a tree
 
 ## The Way of Traverse
+
+* pre-order walk
+* in-order walk
+* post-order walk
+* level-order walk
